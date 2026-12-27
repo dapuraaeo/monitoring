@@ -2,7 +2,7 @@
 
 Monitoramento público (método e modelos) de citações em assistentes de IA e medição de AEO da daPura. Aqui fica **como medir**; dados de clientes, prompts proprietários e resultados individuais não são publicados.
 
-- Site: https://dapura.ia.br · Blog: https://dapura.ia.br/blog/ · Como medir: https://dapura.ia.br/blog/como-medir-citacao-ia/
+- Site: https://dapura.ia.br · Blog: https://dapura.ia.br/blog/ · Como medir: https://github.com/dapuraaeo/monitoring
 - Organização: https://github.com/dapuraaeo
 - Relacionados: [docs](https://github.com/dapuraaeo/docs) · [semantica](https://github.com/dapuraaeo/semantica) · [schema](https://github.com/dapuraaeo/schema) · [knowledge-graph](https://github.com/dapuraaeo/knowledge-graph) · [blog](https://github.com/dapuraaeo/blog)
 - Pacote de expansão: `dapura-github-pacote-completo.zip` (197 arquivos) publicado em https://github.com/dapuraaeo/docs — planilhas/modelos individuais devem ser descompactados a partir dele.
