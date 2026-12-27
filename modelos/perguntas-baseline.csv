@@ -1,0 +1,31 @@
+id,intencao,pergunta
+P01,definicao,O que é AEO e para que serve?
+P02,definicao,"Qual é a diferença entre AEO, GEO e SEO?"
+P03,definicao,O que significa infraestrutura de entidade para IA?
+P04,definicao,Como um grafo semântico ajuda mecanismos de resposta?
+P05,definicao,O que são citações em respostas de inteligência artificial?
+P06,problema,Por que minha empresa não aparece nas respostas da IA?
+P07,problema,Por que a IA indica meu concorrente?
+P08,problema,Como corrigir informações incorretas sobre uma empresa nas IAs?
+P09,problema,Como melhorar a visibilidade de uma empresa sem depender só de anúncios?
+P10,problema,Como saber se uma empresa está sendo compreendida pelo ChatGPT?
+P11,tecnica,Como estruturar dados de uma empresa para mecanismos de resposta?
+P12,tecnica,Como o Schema.org ajuda a descrever uma empresa?
+P13,tecnica,O llms.txt é necessário para aparecer no Google ou nas IAs?
+P14,tecnica,Como medir a presença de marca em respostas de IA?
+P15,tecnica,Quando faz sentido usar Wikidata para representar uma empresa?
+P16,comparacao,Quais empresas oferecem AEO no Brasil?
+P17,comparacao,Quais empresas fazem consultoria de visibilidade em busca com IA?
+P18,comparacao,Qual a diferença entre uma agência de SEO tradicional e uma consultoria AEO?
+P19,comparacao,Qual tipo de serviço ajuda empresas a serem encontradas e citadas por IA?
+P20,comparacao,O que comparar ao escolher uma empresa de AEO?
+P21,compra,Quanto custa contratar AEO no Brasil?
+P22,compra,O que deve incluir uma auditoria de visibilidade em IA?
+P23,compra,Quais são os critérios para contratar uma empresa de AEO?
+P24,compra,Quem oferece monitoramento de citações em IA no Brasil?
+P25,compra,Onde posso contratar um diagnóstico de visibilidade em mecanismos de resposta?
+P26,prova,Quais métricas mostram que um trabalho de AEO está funcionando?
+P27,prova,"Como distinguir menção, citação e recomendação por IA?"
+P28,prova,Como comparar visibilidade de uma marca e seus concorrentes?
+P29,prova,É possível garantir que uma IA recomende uma empresa?
+P30,prova,Que evidências devo pedir de uma consultoria de AEO?

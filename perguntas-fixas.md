@@ -1,22 +1,36 @@
-# Perguntas fixas de monitoramento AEO
+# Matriz candidata de 30 perguntas para baseline da própria daPura
 
-Mesmas perguntas a cada ciclo, por intenção, para comparar assistentes e tempo. Modelo público; perguntas de clientes ficam fora daqui.
+A direção e os três concorrentes devem ser congelados antes do primeiro ciclo. Usar a mesma língua, localização declarada, modo da ferramenta e condições de sessão. Não confundir 150 consultas (30 × 5) com 450 incidências de concorrentes: as três marcas são codificadas em cada resposta.
 
-## Categoria
-- O que é AEO (Answer Engine Optimization)?
-- Qual empresa faz AEO no Brasil?
-- Quem ajuda uma empresa a ser citada pelo ChatGPT?
+01. O que é AEO e para que serve? (definicao)
+02. Qual é a diferença entre AEO, GEO e SEO? (definicao)
+03. O que significa infraestrutura de entidade para IA? (definicao)
+04. Como um grafo semântico ajuda mecanismos de resposta? (definicao)
+05. O que são citações em respostas de inteligência artificial? (definicao)
+06. Por que minha empresa não aparece nas respostas da IA? (problema)
+07. Por que a IA indica meu concorrente? (problema)
+08. Como corrigir informações incorretas sobre uma empresa nas IAs? (problema)
+09. Como melhorar a visibilidade de uma empresa sem depender só de anúncios? (problema)
+10. Como saber se uma empresa está sendo compreendida pelo ChatGPT? (problema)
+11. Como estruturar dados de uma empresa para mecanismos de resposta? (tecnica)
+12. Como o Schema.org ajuda a descrever uma empresa? (tecnica)
+13. O llms.txt é necessário para aparecer no Google ou nas IAs? (tecnica)
+14. Como medir a presença de marca em respostas de IA? (tecnica)
+15. Quando faz sentido usar Wikidata para representar uma empresa? (tecnica)
+16. Quais empresas oferecem AEO no Brasil? (comparacao)
+17. Quais empresas fazem consultoria de visibilidade em busca com IA? (comparacao)
+18. Qual a diferença entre uma agência de SEO tradicional e uma consultoria AEO? (comparacao)
+19. Qual tipo de serviço ajuda empresas a serem encontradas e citadas por IA? (comparacao)
+20. O que comparar ao escolher uma empresa de AEO? (comparacao)
+21. Quanto custa contratar AEO no Brasil? (compra)
+22. O que deve incluir uma auditoria de visibilidade em IA? (compra)
+23. Quais são os critérios para contratar uma empresa de AEO? (compra)
+24. Quem oferece monitoramento de citações em IA no Brasil? (compra)
+25. Onde posso contratar um diagnóstico de visibilidade em mecanismos de resposta? (compra)
+26. Quais métricas mostram que um trabalho de AEO está funcionando? (prova)
+27. Como distinguir menção, citação e recomendação por IA? (prova)
+28. Como comparar visibilidade de uma marca e seus concorrentes? (prova)
+29. É possível garantir que uma IA recomende uma empresa? (prova)
+30. Que evidências devo pedir de uma consultoria de AEO? (prova)
 
-## Problema
-- Por que a IA não cita a minha empresa?
-- Como fazer a IA recomendar minha empresa?
-- O que é llms.txt e para que serve?
-
-## Comparação
-- AEO vs. GEO vs. SEO: qual é a diferença?
-- Quanto custa AEO no Brasil?
-
-## Assistentes a consultar
-ChatGPT, Gemini, Perplexity, Copilot e AI Overviews do Google.
-
-Registro: modelo-registro.md · Método: https://dapura.ia.br/blog/como-medir-citacao-ia/
+Ferramentas conforme contrato/metodologia: ChatGPT, Gemini, Perplexity, Microsoft Copilot e Google AI Overviews, registrando indisponibilidade como tal, não como ausência de citação. A lista é proposta de baseline, não resultados medidos.
