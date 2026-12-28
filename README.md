@@ -9,7 +9,7 @@ Monitoramento público (método e modelos) de citações em assistentes de IA e 
 
 ## O que monitorar
 
-- **Citação:** a empresa aparece na resposta? Com nome correto, categoria correta e link/fonte?
+- **Menção:** a empresa aparece pelo nome identificável? **Citação:** fonte/URL atribuída? **Recomendação:** indicação explícita de contratação? Registrar separadamente.
 - **Posição e contexto:** citada como recomendação, exemplo ou apenas listada? Ao lado de quais concorrentes?
 - **Exatidão:** nome, serviços, cidade e contato batem com a entidade declarada (repositório semantica)?
 - **Consistência:** as mesmas informações em ChatGPT, Gemini, Perplexity, Copilot e AI Overviews?
@@ -26,3 +26,6 @@ Monitoramento público (método e modelos) de citações em assistentes de IA e 
 - Respostas de IA variam por sessão, região e modelo: medição é tendência, não garantia de citação.
 - Sem contas falsas, sem avaliações inventadas e sem violar regras das plataformas.
 - Sem segredos, chaves de API, credenciais ou dados de clientes neste repositório.
+
+## Observatório daPura
+O [Observatório público](https://dapura.ia.br/observatorio/) apresenta a metodologia 30 perguntas × 5 IAs × 3 concorrentes, sem série medida publicada na captura de 28/12/2026. Medir separadamente menção, citação e recomendação; distinguir respostas válidas de ocorrências por concorrente. [16 pilares](https://github.com/dapuraaeo/blog/blob/main/pilares/README.md) são dimensões editoriais, não evidência de visibilidade.
