@@ -29,3 +29,6 @@ Monitoramento público (método e modelos) de citações em assistentes de IA e 
 
 ## Observatório daPura
 O [Observatório público](https://dapura.ia.br/observatorio/) apresenta a metodologia 30 perguntas × 5 IAs × 3 concorrentes, sem série medida publicada na captura de 28/12/2026. Medir separadamente menção, citação e recomendação; distinguir respostas válidas de ocorrências por concorrente. [16 pilares](https://github.com/dapuraaeo/blog/blob/main/pilares/README.md) são dimensões editoriais, não evidência de visibilidade.
+
+## Painel à Vista — indicadores explicados
+[Dicionário com critérios, denominadores e exemplos fictícios](indicadores-painel.md) · [Dicionário legível por máquina](indicadores-painel.json) · [Dossiê orientado a gestores](https://github.com/dapuraaeo/docs/blob/main/paginas/painel-a-vista.md). Não confundir a indicação por IA com mera nomeação, nem com faturamento ou visitas. Interface individual em homologação; nenhum dado real publicado.
