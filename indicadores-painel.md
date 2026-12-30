@@ -1,8 +1,12 @@
-# Indicadores do Painel à Vista — critérios públicos de medição
+# Indicadores de AEO e de presença em IA — critérios públicos do Painel à Vista
 
 **O que medem?** A presença observada de uma empresa em respostas de IA, a qualidade das informações a seu respeito e a evidência das entregas realizadas. Estas são definições técnicas para interpretar o método da daPura AEO, não dados ou resultados de clientes. O painel individual encontra-se em homologação.
 
 Fontes: [Painel à Vista](https://dapura.ia.br/#painel-a-vista) · [Auditoria e monitoramento](https://dapura.ia.br/aeo/auditoria/) · [Observatório](https://dapura.ia.br/observatorio/) · [Dossiê](https://github.com/dapuraaeo/docs/blob/main/paginas/painel-a-vista.md).
+
+## Escopo terminológico
+
+Indicadores de IA é um termo guarda-chuva que inclui, por exemplo, métricas de sistemas e modelos. Os indicadores de AEO desta metodologia dizem respeito à presença observável da entidade nas respostas em amostras comparáveis e às evidências operacionais do serviço de otimização de mecanismos de resposta. A expressão canônica para a dimensão externa é indicadores de presença em IA. Indicadores de entregas e pendências são operacionais; não são, isoladamente, medidas de presença em IA.
 
 ## 1. Unidade de análise
 
