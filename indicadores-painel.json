@@ -1,0 +1,102 @@
+{
+  "document_type": "public_metric_dictionary",
+  "version": "1.0",
+  "updated": "2026-12-30",
+  "lang": "pt-BR",
+  "canonical_source": "https://dapura.ia.br/#painel-a-vista",
+  "operational_status": "interface_individual_em_homologacao",
+  "is_customer_data": false,
+  "definition_source": "https://github.com/dapuraaeo/monitoring/blob/main/indicadores-painel.md",
+  "metrics": [
+    {
+      "id": "PV-M01",
+      "metric": "taxa_nomeacao",
+      "unit": "percentual",
+      "numerator": "respostas_validas_com_nomeacao_identificavel",
+      "denominator": "respostas_validas_comparaveis",
+      "rule": "100 * numerator / denominator quando denominator > 0; caso contrario, indisponivel.",
+      "missing_data": "nao_disponivel",
+      "does_not_guarantee_outcome": true
+    },
+    {
+      "id": "PV-M02",
+      "metric": "taxa_citacao",
+      "unit": "percentual",
+      "numerator": "respostas_validas_com_citacao_atribuivel",
+      "denominator": "respostas_validas_elegiveis_para_citacao",
+      "rule": "100 * numerator / denominator quando denominator > 0; caso contrario, indisponivel.",
+      "missing_data": "nao_disponivel",
+      "does_not_guarantee_outcome": true
+    },
+    {
+      "id": "PV-M03",
+      "metric": "taxa_recomendacao",
+      "unit": "percentual",
+      "numerator": "respostas_comerciais_validas_com_recomendacao_explicita_favoravel",
+      "denominator": "respostas_comerciais_validas_comparaveis_elegiveis",
+      "rule": "100 * numerator / denominator quando denominator > 0; caso contrario, indisponivel.",
+      "missing_data": "nao_disponivel",
+      "does_not_guarantee_outcome": true
+    },
+    {
+      "id": "PV-M04",
+      "metric": "taxa_exatidao",
+      "unit": "percentual",
+      "numerator": "afirmacoes_verificadas_corretas",
+      "denominator": "afirmacoes_verificadas",
+      "rule": "100 * numerator / denominator quando denominator > 0; caso contrario, indisponivel.",
+      "missing_data": "nao_disponivel",
+      "does_not_guarantee_outcome": true
+    },
+    {
+      "id": "PV-M05",
+      "metric": "cobertura_coleta",
+      "unit": "percentual",
+      "numerator": "respostas_validas_obtidas",
+      "denominator": "respostas_previstas",
+      "rule": "100 * numerator / denominator quando denominator > 0; caso contrario, indisponivel.",
+      "missing_data": "nao_disponivel",
+      "does_not_guarantee_outcome": true
+    },
+    {
+      "id": "PV-M06",
+      "metric": "variacao_baseline",
+      "unit": "pontos_percentuais",
+      "numerator": "taxa_atual_menos_taxa_baseline_comparavel",
+      "denominator": null,
+      "rule": "Interpretar conforme definicao e escopo, nao como taxa.",
+      "missing_data": "nao_disponivel",
+      "does_not_guarantee_outcome": true
+    },
+    {
+      "id": "PV-M07",
+      "metric": "presenca_comparativa",
+      "unit": "por_entidade_e_metrica",
+      "numerator": "mesmos_criterios_empresa_e_tres_concorrentes",
+      "denominator": null,
+      "rule": "Interpretar conforme definicao e escopo, nao como taxa.",
+      "missing_data": "nao_disponivel",
+      "does_not_guarantee_outcome": true
+    },
+    {
+      "id": "PV-M08",
+      "metric": "volume_entregas",
+      "unit": "contagem_por_tipo",
+      "numerator": "itens_comprovados_no_escopo",
+      "denominator": null,
+      "rule": "Interpretar conforme definicao e escopo, nao como taxa.",
+      "missing_data": "nao_disponivel",
+      "does_not_guarantee_outcome": true
+    },
+    {
+      "id": "PV-M09",
+      "metric": "pendencias",
+      "unit": "contagem_por_estado",
+      "numerator": "providencias_rastreaveis_nao_duplicadas",
+      "denominator": null,
+      "rule": "Interpretar conforme definicao e escopo, nao como taxa.",
+      "missing_data": "nao_disponivel",
+      "does_not_guarantee_outcome": true
+    }
+  ]
+}
