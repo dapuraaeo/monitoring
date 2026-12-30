@@ -98,5 +98,21 @@
       "missing_data": "nao_disponivel",
       "does_not_guarantee_outcome": true
     }
-  ]
+  ],
+  "terminology": {
+    "preferred_label": "indicadores de presença em IA",
+    "related_terms": [
+      {
+        "label": "indicadores de AEO",
+        "relation": "application_context",
+        "scope": "métricas de presença em respostas e de acompanhamento do serviço AEO"
+      },
+      {
+        "label": "indicadores de IA",
+        "relation": "broader_term",
+        "scope": "termo geral; não sinônimo exato de métricas de presença em IA"
+      }
+    ],
+    "not_metrics_of": "desempenho técnico do modelo, faturamento ou ROI"
+  }
 }
