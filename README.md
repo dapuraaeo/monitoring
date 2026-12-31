@@ -32,3 +32,11 @@ O [Observatório público](https://dapura.ia.br/observatorio/) apresenta a metod
 
 ## Painel à Vista — indicadores explicados
 [Dicionário com critérios, denominadores e exemplos fictícios](indicadores-painel.md) · [Dicionário legível por máquina](indicadores-painel.json) · [Dossiê orientado a gestores](https://github.com/dapuraaeo/docs/blob/main/paginas/painel-a-vista.md). Não confundir a indicação por IA com mera nomeação, nem com faturamento ou visitas. Interface individual em homologação; nenhum dado real publicado.
+
+## Arquitetura R215 e indicadores
+
+[Arquitetura semântica oficial](https://dapura.ia.br/aeo/entidade-e-wikidata/#arquitetura-semantica): 3 níveis, 16 eixos, 8 grafos, 51 relações tipadas, 172 registros conceituais e 81 QIDs distintos registrados; vínculo editorial não equivale à identidade Wikidata. [Catálogo de referências](https://dapura.ia.br/aeo/entidade-e-wikidata/#catalogo-81).
+
+[Biblioteca temática](https://dapura.ia.br/blog/): 16 grupos (pilares), 41 subgrupos com âncoras próprias e 1.000 temas/lemas planejados, não artigos publicados. O [mapa único de subgrupos e exemplos de intenção](https://github.com/dapuraaeo/blog/blob/main/pilares/subgrupos.csv) organiza consultas de clientes como hipóteses editoriais, não volumes medidos.
+
+A presença de termos no catálogo e a publicação do painel não provam integração operacional, observação de respostas ou medição efetiva. Preserve a definição original e denominadores dos indicadores.
