@@ -63,3 +63,6 @@ Fontes técnicas:
 - [Bing Webmaster Tools — AI Performance](https://www.bing.com/webmasters/help/ai-performance-9f8e7d6c): dados de citações das experiências cobertas pelo produto não comprovam recomendação, posição ou resultado comercial.
 
 A apresentação pública é demonstrativa. Dados identificáveis e resultados de clientes não são publicados no GitHub. Sem credenciais, prompts proprietários, chaves, ou registros de execução individual.
+
+## Distinção do diagnóstico instantâneo — 30/12/2026
+O índice 0–100 do [diagnóstico instantâneo gratuito](https://dapura.ia.br/aeo/auditoria/#audit-form) é uma autoavaliação declarada, não indicador coletado de visibilidade, baseline, recomendação ou exatidão. Quatro dimensões auxiliam a identificar prioridades; não devem ser misturadas aos denominadores do dicionário de métricas. A seção pública do painel foi antecipada após os fatos oficiais na home, sem alterar regras de medição ou escopo por plano. Seu endereço permanece https://dapura.ia.br/#painel-a-vista.
