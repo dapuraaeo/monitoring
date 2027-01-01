@@ -66,3 +66,6 @@ A apresentação pública é demonstrativa. Dados identificáveis e resultados d
 
 ## Distinção do diagnóstico instantâneo — 30/12/2026
 O índice 0–100 do [diagnóstico instantâneo gratuito](https://dapura.ia.br/aeo/auditoria/#audit-form) é uma autoavaliação declarada, não indicador coletado de visibilidade, baseline, recomendação ou exatidão. Quatro dimensões auxiliam a identificar prioridades; não devem ser misturadas aos denominadores do dicionário de métricas. A seção pública do painel foi antecipada após os fatos oficiais na home, sem alterar regras de medição ou escopo por plano. Seu endereço permanece https://dapura.ia.br/#painel-a-vista.
+
+## R268 — conexão pública editorial
+[Guia do Blogger](https://dapuraaeo.blogspot.com/#indicadores) preserva três imagens demonstrativas e definições de nomeação, citação, recomendação e exatidão. [Mapa](https://dapura.ia.br/mapa-aeo/) demonstra estrutura, não mede visibilidade. [Abrangência](https://dapura.ia.br/abrangencia/) permite recorte geográfico coerente, sem criar resultado nem mudar denominadores. [FAQ](https://dapura.ia.br/faq/) separa procura, oportunidade e venda.
